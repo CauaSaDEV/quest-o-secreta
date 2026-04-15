@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questão Secreta</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body>
+    <h1>Sistema de Cadastro de Funcionários</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Idade</th>
+                <th>Cargo</th>
+                <th>Salário</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody id="tbody" aria-placeholder="Nenhum Funcionário cadastrado ainda">
+
+        </tbody>
+    </table>
+    <br>
+
+
+    <form id="form1">
+        <h2>Cadastrar Novo Funcionário</h2>
+        <label>Nome:</label><br>
+        <input type="text" name="nome" placeholder="Digite o nome completo">
+        <br>
+
+        <label>Idade:</label><br>
+        <input type="number" name="idade" placeholder="Digite a idade">
+        <br>
+
+
+        <label>Cargo:</label><br>
+        <input type="text" name="cargo" placeholder="Digite o cargo">
+        <br>
+
+        <label>Salário:</label><br>
+        <input type="number" name="salario" placeholder="Digite o salário">
+        <br>
+        <br>
+
+
+        <button class="cadastro" type="button" onclick="verificar()">Cadastrar</button>
+        <button class="limpar" type="reset">Limpar</button>  
+    </form>
+    <script src="main.js"></script>
+</body>
+</html>
